@@ -11,10 +11,10 @@
 
 ---
 
-## ✨ A bit about me
+<!-- ## ✨ A bit about me
 
 > I'm a **[your role / what you do]** interested in **[topics you care about]**.
-> Right now, I'm learning **[what you're exploring]** and building **[what you're working on]**.
+> Right now, I'm learning **[what you're exploring]** and building **[what you're working on]**. -->
 
 <!-- Replace the bracketed prompts above with a short intro that sounds like you. -->
 
